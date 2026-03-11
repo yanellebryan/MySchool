@@ -1,0 +1,17 @@
+-----------Terminal 1: Run Django Server
+This terminal runs your website.
+
+powershell
+
+cd django_tailwind_project
+.\venv\Scripts\activate
+python manage.py runserver
+
+--------Terminal 2: Run Tailwind Watcher
+This terminal watches for changes in your HTML/CSS and updates the styles automatically.
+
+powershell
+
+cd django_tailwind_project
+.\venv\Scripts\activate
+python manage.py tailwind start
